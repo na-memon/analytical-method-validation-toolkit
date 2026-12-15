@@ -3,10 +3,10 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Data-Pandas%2FNumPy-orange?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-yellow?style=flat-square&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://shields.io)
-![ReportLab](https://shields.io)
-![OpenPyXL](https://shields.io)
-![Pytest](https://shields.io)
+![Matplotlib](https://img.shields.io/badge/Visualization-Matplotlib-blue?style=flat-square)
+![ReportLab](https://img.shields.io/badge/PDF-ReportLab-red?style=flat-square)
+![OpenPyXL](https://img.shields.io/badge/Excel-OpenPyXL-green?style=flat-square)
+![Pytest](https://img.shields.io/badge/Testing-Pytest-purple?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)
 
 Turn raw HPLC-style validation data into **system suitability, linearity, weighted regression, LOD and LOQ, accuracy, precision, specificity, robustness, solution stability, a PASS / FAIL summary and a formatted PDF report**, in seconds.
@@ -60,10 +60,44 @@ Method validation involves many repetitive calculations (calibration lines, reco
 ![Report page 1](docs/report_page1.png)
 ![Report page 2](docs/report_page2.png)
 
+## Version History
+
+### Current Version (v2.0)
+
+The current version extends the original toolkit with:
+
+- Automated PDF reporting
+- PNG chart generation
+- JSON and CSV summary exports
+- Specificity studies
+- Robustness studies
+- Solution stability studies
+- Weighted regression model selection
+- Data integrity provenance
+- Expanded automated testing
+
+### Legacy Version (v1.0)
+
+The original toolkit is preserved in:
+
+```text
+legacy_v1/
+```
+
+Version 1 focused on:
+
+- Linearity
+- LOD and LOQ
+- Accuracy
+- Precision
+- Excel report generation
+
+and is retained for reference and project evolution history.
+
 ## Quick start (Python)
 
 ```bash
-git clone https://github.com/<your-username>/method-validation-toolkit.git
+git clone https://github.com/na-memon/analytical-method-validation-toolkit.git
 cd method-validation-toolkit
 pip install -r requirements.txt
 
@@ -74,11 +108,11 @@ You get `output/Method_Validation_Report.pdf`, `validation_summary.csv`, `valida
 
 To use your own results, replace the four CSV files in `data/` (keep the column names) and edit `data/criteria.csv`.
 ```
-## Optional: import from instrument software (CDS export)
+## Optional: import from instrument software (CDS export import support)
 ```bash
 python method_validation.py --import-cds data/empower_export_demo.csv --vendor auto
 ```
-Supported vendor profiles: auto, empower, chemstation, labsolutions, generic, plus .cdf raw chromatogram signals via scipy.io.netcdf_file.
+Prototype import adapters are included for common CDS export formats, including Empower, ChemStation/OpenLab, LabSolutions, generic mapped CSV files and ASTM AIA/ANDI .cdf signal files.
 
 ## Input files
 
@@ -178,4 +212,9 @@ Akhter N. Analytical method validation automation and data analysis (Excel, VBA,
 
 ## Citation
 
-> Akhter, N. (2026). Analytical Method Validation Toolkit (AMV-Toolkit): Open-source ICH Q2(R2) validation calculator and report generator. GitHub repository.
+If use this repository in teaching, demonstrations, portfolio work, or internal evaluations, please cite:
+
+Akhter, N. Analytical Method Validation Toolkit (AMV-Toolkit). GitHub Repository.
+
+Repository:
+https://github.com/na-memon/analytical-method-validation-toolkit
