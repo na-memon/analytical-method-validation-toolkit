@@ -208,7 +208,9 @@ MIT. See `LICENSE`.
 
 ## Author
 
-Akhter N. Analytical method validation automation and data analysis (Excel, VBA, Google Sheets/Apps Script, Python).
+Dr. Najeeb Akhter 
+Marine Pharmacologist
+Analytical method validation automation and data analyst (Excel, VBA, Google Sheets/Apps Script, Python).
 
 ## Citation
 
