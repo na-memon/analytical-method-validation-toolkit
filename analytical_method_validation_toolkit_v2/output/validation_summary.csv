@@ -1,0 +1,31 @@
+group,parameter,result,criterion,status
+System suitability,Peak area %RSD (n=6),0.32 %,<= 2.0 %,PASS
+System suitability,Retention time %RSD,0.50 %,<= 1.0 %,PASS
+System suitability,Tailing factor (maximum),1.18,<= 2.0,PASS
+System suitability,Theoretical plates (minimum),7652,>= 2000,PASS
+System suitability,Resolution (minimum),3.28,>= 2.0,PASS
+System suitability,System suitability gate,VALID,All system suitability criteria met,PASS
+Linearity,Correlation coefficient r,0.99992,>= 0.999,PASS
+Linearity,Y-intercept as % of 100 % response,0.39 %,<= 2.0 %,PASS
+Range,Concentrations tested,50 to 150 ug/mL,Reported,REPORTED
+Sensitivity,LOD (3.3 x sigma / S),1.50 ug/mL,Reported,REPORTED
+Sensitivity,LOQ (10 x sigma / S),4.54 ug/mL,Reported,REPORTED
+Weighted regression,Selected weighting model,1,Minimizes back-calculated bias,REPORTED
+Weighted regression,Max standard back-calculated bias (%),0.60 %,<= 15.0 %,PASS
+Weighted regression,Lowest level (LLOQ) bias (%),0.28 %,<= 20.0 %,PASS
+Accuracy,Mean recovery at 80 % (n=3),99.4 %,98.0 to 102.0 %,PASS
+Accuracy,Mean recovery at 100 % (n=3),99.4 %,98.0 to 102.0 %,PASS
+Accuracy,Mean recovery at 120 % (n=3),99.9 %,98.0 to 102.0 %,PASS
+Precision,Repeatability %RSD (n=6),0.76 %,<= 2.0 %,PASS
+Precision,Intermediate precision %RSD (n=12),0.68 %,<= 2.0 %,PASS
+Precision,Difference between the two means,0.69 %,<= 2.0 %,PASS
+Specificity,Blank/placebo interference,0.24 %,<= 0.5 %,PASS
+Specificity,Minimum chromatographic resolution,2.15,>= 1.5,PASS
+Specificity,Peak purity (all critical samples),PASS,True,PASS
+Specificity,Mass balance range (stressed samples),94.6 to 98.0 %,90.0 to 110.0 %,PASS
+Robustness,Max assay difference from nominal,0.40 %,<= 2.0 %,PASS
+Robustness,Worst-case resolution,2.95,>= 1.5,PASS
+Robustness,Worst-case tailing factor,1.21,<= 2.0,PASS
+Solution stability,Minimum recovery vs initial,98.09 %,>= 95.0 %,PASS
+Solution stability,Maximum recovery vs initial,100.06 %,<= 105.0 %,PASS
+Solution stability,Max absolute trend (%/h),0.078 %/h,<= 0.15 %/h,PASS

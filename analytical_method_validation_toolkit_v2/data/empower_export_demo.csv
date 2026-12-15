@@ -1,0 +1,4 @@
+Sample Name,Vial,Injection Date,Name,RT,Area,Height,USP Resolution,USP Tailing,USP Plate Count,Amount
+STD_50_1,1,2026-01-10 09:00,Compound X,4.61,1075135,185200,3.42,1.16,7820,50.0
+STD_100_1,2,2026-01-10 09:12,Compound X,4.62,2149298,370100,3.4,1.18,7805,100.0
+STD_150_1,3,2026-01-10 09:24,Compound X,4.63,3224859,555400,3.39,1.19,7780,150.0

@@ -1,0 +1,11 @@
+condition,sample_type,time_h,replicate,response_area,measured_pct_initial
+Autosampler,Standard,0,1,2150493,100.06
+Autosampler,Standard,4,1,2160610,99.97
+Autosampler,Standard,8,1,2140853,99.71
+Autosampler,Standard,12,1,2137649,99.69
+Autosampler,Standard,24,1,2124472,99.14
+Autosampler,Standard,48,1,2116361,98.52
+Bench,Standard,0,1,2142808,100.0
+Bench,Standard,4,1,2140527,99.62
+Bench,Standard,8,1,2121578,99.3
+Bench,Standard,24,1,2101681,98.09

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+amv_toolkit.egg-info/
+
+.env
+.venv
+
+outputs/*.xlsx
+outputs/*.pdf
+
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db

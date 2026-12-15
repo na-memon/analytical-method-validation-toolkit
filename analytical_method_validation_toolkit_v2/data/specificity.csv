@@ -1,0 +1,10 @@
+sample_type,sample_id,analyte_peak_area,interfering_peak_area,resolution,tailing_factor,theoretical_plates,peak_purity_pass,mass_balance_pct
+Blank,BLK-1,0,4200,3.1,1.05,7400,True,100.0
+Blank,BLK-2,0,3900,3.2,1.04,7500,True,100.0
+Placebo,PLB-1,0,5100,3.0,1.08,7300,True,100.0
+Reference,REF-1,2154947,0,3.4,1.18,7800,True,100.0
+Stressed_Acid,SA-1,2038580,18000,2.45,1.21,7600,True,96.2
+Stressed_Base,SB-1,2051510,16500,2.38,1.19,7550,True,97.1
+Stressed_Oxidative,SO-1,2012720,21000,2.15,1.24,7400,True,94.6
+Stressed_Thermal,ST-1,2064439,14000,2.55,1.16,7700,True,97.5
+Stressed_Photolytic,SP-1,2070904,12000,2.62,1.17,7720,True,98.0

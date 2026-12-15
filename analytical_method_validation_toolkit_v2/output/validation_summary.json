@@ -1,0 +1,460 @@
+{
+  "provenance": {
+    "author": "Dr. Najeeb Akhter",
+    "software_version": "2.0.0",
+    "generated_at_utc": "2026-12-15T08:52:44Z",
+    "criteria_sha256": "f220cbb7954036b001902629b5befda5865f6ac8f1305f2ee2ae827dd40fdfbb",
+    "input_files": {
+      "accuracy.csv": "0ae0d8badf2342fa6e84234279c46bfaa186cc0419be5cc788196d8f7f4fcc6d",
+      "criteria.csv": "f220cbb7954036b001902629b5befda5865f6ac8f1305f2ee2ae827dd40fdfbb",
+      "empower_export_demo.csv": "79687818809f516d965a10c22a783e47b9a224ea29bd3f10d3fb7c17e026fc61",
+      "linearity.csv": "b1c22e6d4e99626a44ecffd6eea6155f07016db56adc1125620b968a2fcc2b19",
+      "precision.csv": "08ad708f0fd29e7c3fa37c7ca4541c3fb9dee6151abd67571c301a7a58a5f5f6",
+      "robustness.csv": "08e58ed442b1c0ccdef56e03f9f5379e6f7b1f2f5004515f2ebcb05cfa4a2492",
+      "solution_stability.csv": "7f76eab5b6cc70786828ee3b3ec3d4f6a8bb769c714a7ec85168ba63131bdcd1",
+      "specificity.csv": "b64510b4cbe8d9c42d3ac618b192c2c23ec9a356b288ef90202aae567bfa6108",
+      "system_suitability.csv": "0014552c15bc315c5a467a37249a6cd7ee0ab7657d76a51363430b6adf8c13fc"
+    }
+  },
+  "evaluation": [
+    {
+      "group": "System suitability",
+      "parameter": "Peak area %RSD (n=6)",
+      "result": "0.32 %",
+      "criterion": "<= 2.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "System suitability",
+      "parameter": "Retention time %RSD",
+      "result": "0.50 %",
+      "criterion": "<= 1.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "System suitability",
+      "parameter": "Tailing factor (maximum)",
+      "result": "1.18",
+      "criterion": "<= 2.0",
+      "status": "PASS"
+    },
+    {
+      "group": "System suitability",
+      "parameter": "Theoretical plates (minimum)",
+      "result": "7652",
+      "criterion": ">= 2000",
+      "status": "PASS"
+    },
+    {
+      "group": "System suitability",
+      "parameter": "Resolution (minimum)",
+      "result": "3.28",
+      "criterion": ">= 2.0",
+      "status": "PASS"
+    },
+    {
+      "group": "System suitability",
+      "parameter": "System suitability gate",
+      "result": "VALID",
+      "criterion": "All system suitability criteria met",
+      "status": "PASS"
+    },
+    {
+      "group": "Linearity",
+      "parameter": "Correlation coefficient r",
+      "result": "0.99992",
+      "criterion": ">= 0.999",
+      "status": "PASS"
+    },
+    {
+      "group": "Linearity",
+      "parameter": "Y-intercept as % of 100 % response",
+      "result": "0.39 %",
+      "criterion": "<= 2.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Range",
+      "parameter": "Concentrations tested",
+      "result": "50 to 150 ug/mL",
+      "criterion": "Reported",
+      "status": "REPORTED"
+    },
+    {
+      "group": "Sensitivity",
+      "parameter": "LOD (3.3 x sigma / S)",
+      "result": "1.50 ug/mL",
+      "criterion": "Reported",
+      "status": "REPORTED"
+    },
+    {
+      "group": "Sensitivity",
+      "parameter": "LOQ (10 x sigma / S)",
+      "result": "4.54 ug/mL",
+      "criterion": "Reported",
+      "status": "REPORTED"
+    },
+    {
+      "group": "Weighted regression",
+      "parameter": "Selected weighting model",
+      "result": "1",
+      "criterion": "Minimizes back-calculated bias",
+      "status": "REPORTED"
+    },
+    {
+      "group": "Weighted regression",
+      "parameter": "Max standard back-calculated bias (%)",
+      "result": "0.60 %",
+      "criterion": "<= 15.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Weighted regression",
+      "parameter": "Lowest level (LLOQ) bias (%)",
+      "result": "0.28 %",
+      "criterion": "<= 20.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Accuracy",
+      "parameter": "Mean recovery at 80 % (n=3)",
+      "result": "99.4 %",
+      "criterion": "98.0 to 102.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Accuracy",
+      "parameter": "Mean recovery at 100 % (n=3)",
+      "result": "99.4 %",
+      "criterion": "98.0 to 102.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Accuracy",
+      "parameter": "Mean recovery at 120 % (n=3)",
+      "result": "99.9 %",
+      "criterion": "98.0 to 102.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Precision",
+      "parameter": "Repeatability %RSD (n=6)",
+      "result": "0.76 %",
+      "criterion": "<= 2.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Precision",
+      "parameter": "Intermediate precision %RSD (n=12)",
+      "result": "0.68 %",
+      "criterion": "<= 2.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Precision",
+      "parameter": "Difference between the two means",
+      "result": "0.69 %",
+      "criterion": "<= 2.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Specificity",
+      "parameter": "Blank/placebo interference",
+      "result": "0.24 %",
+      "criterion": "<= 0.5 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Specificity",
+      "parameter": "Minimum chromatographic resolution",
+      "result": "2.15",
+      "criterion": ">= 1.5",
+      "status": "PASS"
+    },
+    {
+      "group": "Specificity",
+      "parameter": "Peak purity (all critical samples)",
+      "result": "PASS",
+      "criterion": "True",
+      "status": "PASS"
+    },
+    {
+      "group": "Specificity",
+      "parameter": "Mass balance range (stressed samples)",
+      "result": "94.6 to 98.0 %",
+      "criterion": "90.0 to 110.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Robustness",
+      "parameter": "Max assay difference from nominal",
+      "result": "0.40 %",
+      "criterion": "<= 2.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Robustness",
+      "parameter": "Worst-case resolution",
+      "result": "2.95",
+      "criterion": ">= 1.5",
+      "status": "PASS"
+    },
+    {
+      "group": "Robustness",
+      "parameter": "Worst-case tailing factor",
+      "result": "1.21",
+      "criterion": "<= 2.0",
+      "status": "PASS"
+    },
+    {
+      "group": "Solution stability",
+      "parameter": "Minimum recovery vs initial",
+      "result": "98.09 %",
+      "criterion": ">= 95.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Solution stability",
+      "parameter": "Maximum recovery vs initial",
+      "result": "100.06 %",
+      "criterion": "<= 105.0 %",
+      "status": "PASS"
+    },
+    {
+      "group": "Solution stability",
+      "parameter": "Max absolute trend (%/h)",
+      "result": "0.078 %/h",
+      "criterion": "<= 0.15 %/h",
+      "status": "PASS"
+    }
+  ],
+  "linearity": {
+    "n": 15,
+    "levels": [
+      50,
+      80,
+      100,
+      120,
+      150
+    ],
+    "slope": 21339.97528735632,
+    "intercept": 8406.071264368016,
+    "r": 0.9999230191767887,
+    "r2": 0.9998460442796245,
+    "syx": 9687.867912511714,
+    "slope_ci": [
+      21181.31017176569,
+      21498.64040294695
+    ],
+    "intercept_pct": 0.39236637132088537,
+    "lod": 1.4981256388909916,
+    "loq": 4.5397746633060345,
+    "range": [
+      50.0,
+      150.0
+    ]
+  },
+  "weighted_regression": {
+    "selected": "1",
+    "max_abs_bias_pct": 0.6004806818810758,
+    "llq_bias_pct": 0.28161566184796527,
+    "comparison": [
+      {
+        "weighting": "1",
+        "slope": 21339.975287356316,
+        "intercept": 8406.071264368264,
+        "r2_weighted": 0.9998460442796245,
+        "max_abs_bias_pct": 0.6004806818810758,
+        "llq_bias_pct": 0.28161566184796527,
+        "sum_abs_rel_error": 4.557541240011403
+      },
+      {
+        "weighting": "1/x",
+        "slope": 21346.11970370373,
+        "intercept": 7791.629629626737,
+        "r2_weighted": 0.9998928641432626,
+        "max_abs_bias_pct": 0.6099027350561339,
+        "llq_bias_pct": 0.25274990042758816,
+        "sum_abs_rel_error": 4.501967436535821
+      },
+      {
+        "weighting": "1/x2",
+        "slope": 21358.424316893434,
+        "intercept": 6721.663265305215,
+        "r2_weighted": 0.9999179302828526,
+        "max_abs_bias_pct": 0.6337643170072434,
+        "llq_bias_pct": 0.21002290025700174,
+        "sum_abs_rel_error": 4.487684838638358
+      },
+      {
+        "weighting": "1/y",
+        "slope": 21345.43782054444,
+        "intercept": 7830.056685248374,
+        "r2_weighted": 0.9998926906176894,
+        "max_abs_bias_pct": 0.6079278682579646,
+        "llq_bias_pct": 0.2531639533642931,
+        "sum_abs_rel_error": 4.503655541086491
+      },
+      {
+        "weighting": "1/y2",
+        "slope": 21357.14933262268,
+        "intercept": 6789.503117610458,
+        "r2_weighted": 0.9999177605138024,
+        "max_abs_bias_pct": 0.6299499587299427,
+        "llq_bias_pct": 0.21041850798995654,
+        "sum_abs_rel_error": 4.491010826684311
+      }
+    ]
+  },
+  "accuracy": {
+    "per_level": [
+      {
+        "level_pct": 80,
+        "n": 3,
+        "mean": 99.42818032112147,
+        "sd": 0.8276898572786763,
+        "rsd": 0.8324499700240925
+      },
+      {
+        "level_pct": 100,
+        "n": 3,
+        "mean": 99.379805592316,
+        "sd": 0.4265456272190878,
+        "rsd": 0.4292075484318195
+      },
+      {
+        "level_pct": 120,
+        "n": 3,
+        "mean": 99.86302028756835,
+        "sd": 0.6187528666296477,
+        "rsd": 0.6196015951128552
+      }
+    ],
+    "overall_mean": 99.55700206700193
+  },
+  "precision": {
+    "repeatability": {
+      "n": 6,
+      "mean": 100.46760753932296,
+      "sd": 0.7647087735269099,
+      "rsd": 0.7611495807020222
+    },
+    "intermediate": {
+      "n": 6,
+      "mean": 99.77975919512345,
+      "sd": 0.3850084464000651,
+      "rsd": 0.38585826374582155
+    },
+    "combined": {
+      "n": 12,
+      "mean": 100.12368336722322,
+      "sd": 0.6798703816568253,
+      "rsd": 0.6790305338281128
+    },
+    "mean_difference": 0.6878483441995087,
+    "p_f": 0.1582654033698485,
+    "p_t": 0.07740819527960899
+  },
+  "specificity": {
+    "reference_area": 2154947.0,
+    "max_interference_pct": 0.23666475323987088,
+    "min_resolution": 2.15,
+    "peak_purity_all": true,
+    "mass_balance_min": 94.6,
+    "mass_balance_max": 98.0
+  },
+  "robustness": {
+    "nominal_assay": 100.0,
+    "per_parameter": [
+      {
+        "parameter": "Column_Temp_C",
+        "nominal_assay": 100.0,
+        "max_delta_assay_pct": 0.09999999999999432,
+        "min_resolution": 3.36,
+        "max_tailing": 1.2,
+        "min_plates": 7720.0,
+        "max_area_rsd_pct": 0.5,
+        "worst_level": "Low",
+        "worst_setting": "29.0"
+      },
+      {
+        "parameter": "Flow_mL_min",
+        "nominal_assay": 100.0,
+        "max_delta_assay_pct": 0.20000000000000284,
+        "min_resolution": 3.18,
+        "max_tailing": 1.19,
+        "min_plates": 7200.0,
+        "max_area_rsd_pct": 0.52,
+        "worst_level": "Low",
+        "worst_setting": "0.95"
+      },
+      {
+        "parameter": "Organic_pct",
+        "nominal_assay": 100.0,
+        "max_delta_assay_pct": 0.4000000000000057,
+        "min_resolution": 2.95,
+        "max_tailing": 1.2,
+        "min_plates": 7500.0,
+        "max_area_rsd_pct": 0.61,
+        "worst_level": "Low",
+        "worst_setting": "29.0"
+      },
+      {
+        "parameter": "Wavelength_nm",
+        "nominal_assay": 100.0,
+        "max_delta_assay_pct": 0.09999999999999432,
+        "min_resolution": 3.39,
+        "max_tailing": 1.18,
+        "min_plates": 7790.0,
+        "max_area_rsd_pct": 0.45,
+        "worst_level": "Low",
+        "worst_setting": "253.0"
+      },
+      {
+        "parameter": "pH",
+        "nominal_assay": 100.0,
+        "max_delta_assay_pct": 0.29999999999999716,
+        "min_resolution": 3.1,
+        "max_tailing": 1.21,
+        "min_plates": 7650.0,
+        "max_area_rsd_pct": 0.55,
+        "worst_level": "Low",
+        "worst_setting": "2.9"
+      }
+    ],
+    "max_delta_assay_pct": 0.4000000000000057,
+    "worst_resolution_min": 2.95,
+    "worst_tailing_max": 1.21,
+    "worst_plates_min": 7200.0,
+    "worst_area_rsd_pct": 0.61
+  },
+  "solution_stability": {
+    "per_condition": [
+      {
+        "condition": "Autosampler",
+        "n": 6,
+        "max_time_h": 48.0,
+        "min_recovery_pct": 98.52,
+        "max_recovery_pct": 100.06,
+        "trend_pct_per_h": -0.03270408163265312,
+        "trend_intercept": 100.03826530612245,
+        "trend_r": -0.9922544148857713,
+        "abs_trend_pct_per_h": 0.03270408163265312
+      },
+      {
+        "condition": "Bench",
+        "n": 4,
+        "max_time_h": 24.0,
+        "min_recovery_pct": 98.09,
+        "max_recovery_pct": 100.0,
+        "trend_pct_per_h": -0.07846385542168666,
+        "trend_intercept": 99.95867469879518,
+        "trend_r": -0.9991469844367673,
+        "abs_trend_pct_per_h": 0.07846385542168666
+      }
+    ],
+    "min_recovery_pct": 98.09,
+    "max_recovery_pct": 100.06,
+    "max_abs_trend_pct_per_h": 0.07846385542168666
+  }
+}
