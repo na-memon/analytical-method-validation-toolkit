@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Data-Pandas%2FNumPy-orange?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-yellow?style=flat-square&logo=scikit-learn&logoColor=white)
+![SciPy](https://img.shields.io/badge/Scientific-SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Visualization-Matplotlib-blue?style=flat-square)
 ![ReportLab](https://img.shields.io/badge/PDF-ReportLab-red?style=flat-square)
 ![OpenPyXL](https://img.shields.io/badge/Excel-OpenPyXL-green?style=flat-square)
